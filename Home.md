@@ -11,7 +11,7 @@ Steps to set up Scala Sample Application on Windows 8
 
 Step to compile and run Scala Sample Application
 * Type "play" in command prompt to start
-![](https://postimg.org/image/ysc3w23bv/)
+![](https://s9.postimg.org/pxb9ljejj/image.png)
 * Type "run" to compile and execute the sample application
 ![](https://postimg.org/image/51ozaaicb/)
 * Go to the assigned port in browser to access the website
