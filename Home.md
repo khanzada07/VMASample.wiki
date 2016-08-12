@@ -1,5 +1,21 @@
+# 
+
+
+VMA Sample Application
+This is a basic application developed using Scala. The application display a list of applicants. The applicants can be filtered by reference number or name. The applicant details are displayed when clicked on applicant name. For the purpose of simplicity a build in applicant set is used as demo data. The data can be replaced by a database.
+
 Steps to set up Scala Sample Application on Windows 8
 * Download and install Scala IDE integrated into Eclipse [Scala IDE](http://scala-ide.org/download/sdk.html) 
 * Download and install ruby to compile and run SCSS files [Ruby installter](http://rubyinstaller.org/)
 * Use Egit to Create an empty repository and pull code from [VMASample](https://github.com/khanzada07/VMASample)
+
+Step to compile and run Scala Sample Application
+* Type "play" in command prompt to start
+![](https://postimg.org/image/ysc3w23bv/)
+* Type "run" to compile and execute the sample application
+![](https://postimg.org/image/51ozaaicb/)
+* Go to the assigned port in browser to access the website
+![](https://postimg.org/image/oktkjnh3v/)
+* Type "test" to run all the tests 
+![](https://postimg.org/image/sigu923x7/)
 
