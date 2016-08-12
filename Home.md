@@ -13,9 +13,9 @@ Step to compile and run Scala Sample Application
 * Type "play" in command prompt to start
 ![](https://s9.postimg.org/pxb9ljejj/image.png)
 * Type "run" to compile and execute the sample application
-![](https://postimg.org/image/51ozaaicb/)
+![](https://s9.postimg.org/9nl3in3vj/image.png)
 * Go to the assigned port in browser to access the website
-![](https://postimg.org/image/oktkjnh3v/)
+![](https://s9.postimg.org/rro43a1jz/image.png)
 * Type "test" to run all the tests 
-![](https://postimg.org/image/sigu923x7/)
+![](https://s9.postimg.org/uzslgbntr/image.png)
 
